@@ -19,6 +19,11 @@ Patch1: gnome-device-manager-0.2-fixunderlinking.patch
 # (fc) 0.2-0.20070906.2mdv improve theming notes / warnings (Fedora)
 Patch2: note-theming.patch
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-root
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires: hal-devel >= 0.5.5 
 BuildRequires: gettext
 BuildRequires: scrollkeeper
